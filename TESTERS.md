@@ -1,5 +1,6 @@
 List of commits tested
 ```
+8e9b466f4aa6bc1a86e3d8f241ab20bfd4df0c90 ORNL-RHEA failure Tue Apr 25 15:54:45 2017
 8e9b466f4aa6bc1a86e3d8f241ab20bfd4df0c90 LLNL-LOKI pending Tue Apr 25 12:54:38 2017
 8e9b466f4aa6bc1a86e3d8f241ab20bfd4df0c90 LLNL1 pending Tue Apr 25 12:54:43 2017
 a0ba206121d4e52ad7b3dbc23de924f3d8ae3df6 LLNL-LOKI success Tue Apr 25 12:50:26 2017
