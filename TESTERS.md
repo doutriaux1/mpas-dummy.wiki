@@ -1,5 +1,6 @@
 List of commits tested
 ```
+a0ba206121d4e52ad7b3dbc23de924f3d8ae3df6 LLNL-LOKI pending Tue Apr 25 12:50:09 2017
 a0ba206121d4e52ad7b3dbc23de924f3d8ae3df6 LLNL-DRDOOM success Tue Apr 25 12:49:54 2017
 a0ba206121d4e52ad7b3dbc23de924f3d8ae3df6 LLNL-DRDOOM pending Tue Apr 25 12:49:31 2017
 a0ba206121d4e52ad7b3dbc23de924f3d8ae3df6 LLNL1 pending Tue Apr 25 12:49:23 2017
