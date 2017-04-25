@@ -1,5 +1,6 @@
 List of commits tested
 ```
+8709448d661a5fa0e7f873e1dedf0ecaffb6ffd6 LLNL-LOKI success Tue Apr 25 12:16:19 2017
 8709448d661a5fa0e7f873e1dedf0ecaffb6ffd6 LLNL-LOKI pending Tue Apr 25 12:16:04 2017
 8709448d661a5fa0e7f873e1dedf0ecaffb6ffd6 LLNL1 success Tue Apr 25 12:15:53 2017
 <<<<<<< HEAD
