@@ -1,6 +1,0 @@
-List of commits tested
-```
-d60cb2d5cb1958893116f394a6e316786755c587 LLNL1 success Tue Apr 25 12:56:55
-2017
-d60cb2d5cb1958893116f394a6e316786755c587 LLNL1 pending Tue Apr 25 12:56:43 2017
-```
