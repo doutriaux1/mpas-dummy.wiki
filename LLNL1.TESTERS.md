@@ -1,5 +1,6 @@
 Lists of commits tested
 ```
+cc54755351bac25ca44fb8e48e462ece509dee21 LLNL1 success Tue Apr 25 15:16:24 2017
 cc54755351bac25ca44fb8e48e462ece509dee21 LLNL1 failure Tue Apr 25 18:16:12 2017
 cc54755351bac25ca44fb8e48e462ece509dee21 LLNL1 pending Tue Apr 25 18:16:04 2017
 cc54755351bac25ca44fb8e48e462ece509dee21 LLNL1 pending Tue Apr 25 15:16:05 2017
