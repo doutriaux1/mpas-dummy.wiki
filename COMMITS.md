@@ -1,5 +1,6 @@
 List of commits
 ```
+39686fee82db2fca95c425a872216a56502b4da0 doutriaux1 Tue Apr 25 11:07:58 2017 nice changes
 f615955c3ac68277489accee98bbc8e178fe9038 doutriaux1 Tue Apr 25 09:53:20 2017 better code
 5f0997ff8633a6c29a721755307b9772248bc6bc doutriaux1 Tue Apr 25 09:40:44 2017 better code
 80e078a14e7a044094382908978577bd06b0cd16 doutriaux1 Tue Apr 25 09:38:03 2017 better code
