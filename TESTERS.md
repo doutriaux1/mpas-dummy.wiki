@@ -1,6 +1,11 @@
 List of commits tested
 ```
+8709448d661a5fa0e7f873e1dedf0ecaffb6ffd6 LLNL1 success Tue Apr 25 12:15:53 2017
+<<<<<<< HEAD
 8709448d661a5fa0e7f873e1dedf0ecaffb6ffd6 LLNL1 pending Tue Apr 25 12:15:41 2017
+=======
+8709448d661a5fa0e7f873e1dedf0ecaffb6ffd6 ORNL-RHEA success Tue Apr 25 15:15:33 2017
+>>>>>>> 165b64de9e97cf3698449541c632f1a83779b278
 8709448d661a5fa0e7f873e1dedf0ecaffb6ffd6 LLNL-DRDOOM pending Tue Apr 25 12:15:26 2017
 8709448d661a5fa0e7f873e1dedf0ecaffb6ffd6 ORNL-RHEA pending Tue Apr 25 15:15:17 2017
 a6831c5e41d1a55080a245ea7580335733b020a4 LLNL-LOKI success Tue Apr 25 12:11:19 2017
