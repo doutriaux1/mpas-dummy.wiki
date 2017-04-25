@@ -1,5 +1,6 @@
 List of commits tested
 ```
+d60cb2d5cb1958893116f394a6e316786755c587 ORNL-RHEA pending Tue Apr 25 15:56:12 2017
 8e9b466f4aa6bc1a86e3d8f241ab20bfd4df0c90 LLNL-DRDOOM success Tue Apr 25 12:55:12 2017
 8e9b466f4aa6bc1a86e3d8f241ab20bfd4df0c90 LLNL-LOKI success Tue Apr 25 12:54:56 2017
 8e9b466f4aa6bc1a86e3d8f241ab20bfd4df0c90 LLNL1 success Tue Apr 25 12:55:00 2017
