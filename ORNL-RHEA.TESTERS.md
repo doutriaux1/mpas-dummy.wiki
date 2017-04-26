@@ -1,5 +1,6 @@
 Lists of commits tested
 ```
+e8861f489faf594f6d7faec837289a841d0bcfaf ORNL-RHEA pending Wed Apr 26 01:33:38 2017
 b83b9e2a5d3917be90d05afedba3462598dad214 ORNL-RHEA failure Wed Apr 26 01:22:24 2017
 b83b9e2a5d3917be90d05afedba3462598dad214 ORNL-RHEA pending Wed Apr 26 01:22:20 2017
 ca8934682d87e6a1a272db21b46147d619cbab78 ORNL-RHEA failure Wed Apr 26 01:20:53 2017
