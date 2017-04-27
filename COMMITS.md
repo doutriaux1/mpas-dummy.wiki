@@ -1,5 +1,6 @@
 List of commits
 ```
+35f75b3a610f15978fec63a5f4646df1b83aef2d doutriaux1 Thu Apr 27 09:46:06 2017 yes yet another test comm
 8c80b02c79722d5979a3589b6dd09377da4b36dd doutriaux1 Thu Apr 27 09:44:21 2017 yes yet another test comm
 9112f82e158b5fa344f3c812fe11f5e1c902c49b doutriaux1 Thu Apr 27 09:29:39 2017 yet another test commit
 9c0c346c520b271304acaebe5326adb60b08f47b doutriaux1 Thu Apr 27 09:21:16 2017 yet another test commit
@@ -48,5 +49,4 @@ cfed68e50603e4007777323028c8fa686466b80d doutriaux1 Tue Apr 25 12:37:24 2017 ah!
 8709448d661a5fa0e7f873e1dedf0ecaffb6ffd6 doutriaux1 Tue Apr 25 12:15:19 2017 voila voila
 a6831c5e41d1a55080a245ea7580335733b020a4 doutriaux1 Tue Apr 25 12:10:30 2017 voila
 39686fee82db2fca95c425a872216a56502b4da0 doutriaux1 Tue Apr 25 11:07:58 2017 nice changes
-f615955c3ac68277489accee98bbc8e178fe9038 doutriaux1 Tue Apr 25 09:53:20 2017 better code
 ```
