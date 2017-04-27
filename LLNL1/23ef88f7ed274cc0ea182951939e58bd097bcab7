@@ -1,0 +1,6 @@
+total 48
+-rwxr-xr-x  1 doutriaux1  staff    35 Apr 27 08:43 dummy.bash
+-rw-r--r--  1 doutriaux1  staff  5987 Apr 25 22:14 listen.py
+-rw-r--r--  1 doutriaux1  staff   528 Apr 27 08:56 projects.json
+-rw-r--r--  1 doutriaux1  staff   504 Apr 25 12:36 projects.json.sample
+-rwxr-xr-x  1 doutriaux1  staff   702 Apr 27 07:59 test_vcs.bash
