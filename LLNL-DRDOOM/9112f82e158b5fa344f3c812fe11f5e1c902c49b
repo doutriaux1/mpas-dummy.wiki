@@ -1,0 +1,5 @@
+total 20
+-rwxrwxr-x 1 doutriaux1 doutriaux1   35 Apr 27 08:11 dummy.bash
+-rw-rw-r-- 1 doutriaux1 doutriaux1 5987 Apr 27 08:11 listen.py
+-rw-rw-r-- 1 doutriaux1 doutriaux1  483 Apr 27 09:28 projects.json
+-rw-rw-r-- 1 doutriaux1 doutriaux1  504 Apr 25 12:34 projects.json.sample
