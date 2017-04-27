@@ -1,5 +1,6 @@
 Lists of commits tested
 ```
+8c80b02c79722d5979a3589b6dd09377da4b36dd LLNL-LOKI pending Thu Apr 27 09:44:21 2017
 9112f82e158b5fa344f3c812fe11f5e1c902c49b LLNL-LOKI success Thu Apr 27 09:29:51 2017
 9c0c346c520b271304acaebe5326adb60b08f47b LLNL-LOKI success Thu Apr 27 09:21:31 2017
 bf5bfae75bb5d1c54adfbd238cfdb170ba2b93c2 LLNL-LOKI success Thu Apr 27 09:13:53 2017
