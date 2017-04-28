@@ -1,5 +1,6 @@
 List of commits
 ```
+0a7f149bf5c33e54c547aaa45dedcce79d03d4c2 doutriaux1 Thu Apr 27 23:10:20 2017 yep that is really it
 28be3d92bacfbe54f92f6379ea6318fa761bb0d4 doutriaux1 Thu Apr 27 23:06:13 2017 yep that is really it
 4e634c1b99151feff03f42e8e60dedbe57584b98 doutriaux1 Thu Apr 27 23:00:31 2017 yep
 1c3763ba5983e960cf69242c7d88a7816d279c8d doutriaux1 Thu Apr 27 22:57:27 2017 TTTTTTT
@@ -48,5 +49,4 @@ d702aa07530f5587c5292766e29ce471ae998e9a doutriaux1 Tue Apr 25 13:37:47 2017 crp
 7f954f4c4b3b45a54c54acd05dd438524f155cbd doutriaux1 Tue Apr 25 13:32:11 2017 crp
 d60cb2d5cb1958893116f394a6e316786755c587 doutriaux1 Tue Apr 25 12:56:14 2017 one last test?
 8e9b466f4aa6bc1a86e3d8f241ab20bfd4df0c90 doutriaux1 Tue Apr 25 12:54:33 2017 always testing again and 
-a0ba206121d4e52ad7b3dbc23de924f3d8ae3df6 doutriaux1 Tue Apr 25 12:49:18 2017 always testing again and 
 ```
