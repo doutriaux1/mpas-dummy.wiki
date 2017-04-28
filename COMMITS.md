@@ -1,5 +1,6 @@
 List of commits
 ```
+1c3763ba5983e960cf69242c7d88a7816d279c8d doutriaux1 Thu Apr 27 22:57:27 2017 TTTTTTT
 7b72ab979b8483970c4b2df3e476743f51ee3108 doutriaux1 Thu Apr 27 22:47:58 2017 commit for listener
 e11ec4a468abd65348376a98d24721f8931abbf8 doutriaux1 Thu Apr 27 11:19:47 2017 Reallyfixed thisitme This
 75d9ceb4c5d4095ec60ad81987ad063f90b52ad7 doutriaux1 Thu Apr 27 11:18:19 2017 This ismybug fix
@@ -48,5 +49,4 @@ d60cb2d5cb1958893116f394a6e316786755c587 doutriaux1 Tue Apr 25 12:56:14 2017 one
 a0ba206121d4e52ad7b3dbc23de924f3d8ae3df6 doutriaux1 Tue Apr 25 12:49:18 2017 always testing again and 
 779fcd2126b37ad9a0f493fb779c16f721474018 doutriaux1 Tue Apr 25 12:44:02 2017 testing again and again
 11df3e449c0464f98f5f9724af7d5407dcd68e16 doutriaux1 Tue Apr 25 12:40:33 2017 one more test
-cfed68e50603e4007777323028c8fa686466b80d doutriaux1 Tue Apr 25 12:37:24 2017 ah!
 ```
